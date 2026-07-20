@@ -1,0 +1,1 @@
+@keyframes loaderFailsafe{to{opacity:0;visibility:hidden;pointer-events:none}}.loader{animation:loaderFailsafe 0s 5s forwards}
